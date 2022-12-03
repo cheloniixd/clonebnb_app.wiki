@@ -1,4 +1,5 @@
-## CloneBnB is an Airbnb clone, this is a website to display my skills with rails 7
+# CloneBnB is an Airbnb clone
+## this is a website to display my skills with rails 7
 
 1. User Authentication
     - Email validation
