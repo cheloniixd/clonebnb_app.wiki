@@ -1,4 +1,4 @@
 # CloneBnB Design Documents
 - [Most Viable Product (MVP)](https://github.com/dmurchison/clonebnb_app/wiki/MVP)
 - [PSQL Database Schema](https://github.com/dmurchison/clonebnb_app/wiki/Schema)
-- [Routing](https://github.com/dmurchison/clonebnb_app/wiki/Backend-Routes)
+- [Rails Routes](https://github.com/dmurchison/clonebnb_app/wiki/Backend-Routes)
