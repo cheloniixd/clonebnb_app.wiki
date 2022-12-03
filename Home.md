@@ -1,4 +1,4 @@
-# Stuck Overclone Design Documents
+# CloneBnB Design Documents
 - [MVP List](https://github.com/dmurchison/stuck_overclone_app/wiki/MVP)
 - [Schema](https://github.com/dmurchison/stuck_overclone_app/wiki/Schema)
 - [Sample State](https://github.com/dmurchison/stuck_overclone_app/wiki/Sample-State)
