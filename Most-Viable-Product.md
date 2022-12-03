@@ -1,4 +1,4 @@
-# Minimum Viable Product
+# MVP
 1. User Authentication
     - Email validation
     - OmniAuth Capabilities
