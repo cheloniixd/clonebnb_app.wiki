@@ -9,5 +9,4 @@
 4. Photo Uploads
     - Logged-in users can upload new photos to a current listing anytime.
 7. Production [README](https://github.com/dmurchison/clonebnb_app)
-    - For more details check out the [README](https://github.com/dmurchison/clonebnb_app)
   
