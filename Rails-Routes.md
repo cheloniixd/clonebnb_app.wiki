@@ -1,19 +1,25 @@
 # Rails Routes
 
-## `root`
-    - `home#index`
+## Routes 
 
-## `users`
-    - `new_user_session` GET `/users/sign_in`
-    - `user_session` POST `/users/sign_in`
-    - `destroy_user_session` DELETE `/users/sign_out`
-    - `new_user_password` GET `/users/password/new`
-    - `edit_user_password` GET `/users/password/edit`
-    - `user_password` PATCH `/users/password`
+### `root`
+- `home#index` `/`
+
+### `users`
+- `new_user_session` GET `/users/sign_in`
+- `user_session` POST `/users/sign_in`
+- `destroy_user_session` DELETE `/users/sign_out`
+- `new_user_password` GET `/users/password/new`
+- `edit_user_password` GET `/users/password/edit`
+- `user_password` PATCH `/users/password`
+
+### `listings`
+- 
+-
 
 
 
-## `/config.rb`
+## Config File: `/config.rb`
 ```ruby
 Rails.application.routes.draw do
   devise_for :users
@@ -24,3 +30,4 @@ Rails.application.routes.draw do
 end
 
 ```
+
