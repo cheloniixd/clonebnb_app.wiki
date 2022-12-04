@@ -25,7 +25,8 @@
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null                       |
 | `description`        | text      | not null                       |
-| `photos`             | data      | not null, indexed, foreign key |
+| `photos`             | data      | not null                       |
+| `author_id`          | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
