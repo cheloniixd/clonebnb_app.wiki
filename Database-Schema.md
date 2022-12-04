@@ -11,7 +11,6 @@
 | `reset_session_token` | string    | not null, indexed, unique |
 | `created_at`          | datetime  | not null                  |
 | `updated_at`          | datetime  | not null                  |
-
 - index on `email, unique: true`
 - index on `reset_password_token, unique: true`
 - `has_many listings`
@@ -27,6 +26,5 @@
 | `photos`             | data      | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
-
 - 
 - 
