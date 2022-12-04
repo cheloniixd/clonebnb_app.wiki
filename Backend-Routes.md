@@ -1,7 +1,5 @@
 # Rails Routes
 
-## Routes 
-
 ### `root`
 - `home#index` `/`
 
