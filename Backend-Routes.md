@@ -11,10 +11,6 @@
 - `edit_user_password` GET `/users/password/edit`
 - `user_password` PATCH `/users/password`
 
-### `listings`
-- 
--
-
 
 
 ## Config File: `/config.rb`
