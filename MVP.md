@@ -1,4 +1,4 @@
-# Most Viable Product
+# Minimum Viable Product
 1. User Authentication
     - Email validation
     - OmniAuth Capabilities
